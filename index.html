@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aashika Mukarigari | Electrical & Computer Engineering</title>
-<meta name="description" content="Aashika Mukarigari — Electrical and Computer Engineering student at Wayne State University. Research, hardware projects, and experience in sensor systems.">
+<meta name="description" content="Aashika Mukarigari — Electrical and Computer Engineering student at Wayne State University. Research, hardware projects, and software engineering experience.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -32,6 +32,20 @@
   }
   h1, h2, h3 { font-family: 'Source Serif 4', Georgia, serif; margin: 0; }
   a { color: var(--copper); }
+
+  /* Subtle styling for external institutional & organizational hyperlinks */
+  a.inline-link {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--line);
+    text-underline-offset: 3px;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
+  }
+  a.inline-link:hover {
+    color: var(--copper);
+    text-decoration-color: var(--copper);
+  }
+
   .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
 
   header.nav {
@@ -90,16 +104,17 @@
     .entry { grid-template-columns: 1fr; gap: 4px; }
   }
 
-.project-card {
+  .project-card {
     border: 1px solid var(--line); border-left: 4px solid var(--copper); border-radius: 2px; padding: 22px 24px;
     margin-bottom: 20px; background: var(--paper-dim);
-}
-.project-card:nth-of-type(2) { border-left-color: var(--teal); }
-  
+  }
+  .project-card:nth-of-type(2) { border-left-color: var(--teal); }
   .project-card:last-child { margin-bottom: 0; }
   .project-card h3 { font-size: 1.1rem; font-weight: 600; }
   .project-card .meta { font-family: 'IBM Plex Mono', monospace; font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
   .project-card p { color: var(--muted); margin-top: 10px; font-size: 0.96rem; }
+  .project-card ul { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: 0.95rem; }
+  .project-card ul li { margin-bottom: 4px; }
   .project-card .tags { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
   .tag { font-size: 0.78rem; font-family: 'IBM Plex Mono', monospace; color: var(--teal); border: 1px solid var(--teal); padding: 2px 8px; border-radius: 2px; }
   .waveform { margin-top: 14px; display: block; }
@@ -149,7 +164,7 @@
       <path d="M10 35 H60 M35 10 V60" stroke="#d9d2c1" stroke-width="1"/>
     </svg>
     <h1>Aashika Mukarigari</h1>
-    <p class="role">Electrical &amp; Computer Engineering — Wayne State University</p>
+    <p class="role"><a class="inline-link" href="https://engineering.wayne.edu/electrical-computer" target="_blank" rel="noopener noreferrer">Electrical &amp; Computer Engineering</a> — <a class="inline-link" href="https://wayne.edu/" target="_blank" rel="noopener noreferrer">Wayne State University</a></p>
     <p class="bio">I like figuring out how things work, and then making them work better. That curiosity is what pulled me toward Electrical and Computer engineering, where I get to build both the physical hardware and the software behind it.</p>
     <div class="hero-actions">
       <a class="btn primary" href="#projects">View projects</a>
@@ -162,25 +177,30 @@
     <div class="entry">
       <div class="when">Exp. May 2029</div>
       <div>
-        <h3>Wayne State University — Irvin D. Reid Honors College</h3>
-        <div class="org">Bachelor of Science in Electrical and Computer Engineering · GPA 3.84</div>
+        <h3><a class="inline-link" href="https://wayne.edu/" target="_blank" rel="noopener noreferrer">Wayne State University</a> | <a class="inline-link" href="https://engineering.wayne.edu/" target="_blank" rel="noopener noreferrer">College of Engineering</a></h3>
+        <div class="org"><a class="inline-link" href="https://engineering.wayne.edu/electrical-computer" target="_blank" rel="noopener noreferrer">Bachelor of Science in Electrical and Computer Engineering</a>, <a class="inline-link" href="https://honors.wayne.edu/" target="_blank" rel="noopener noreferrer">Irvin D. Reid Honors College</a> · GPA 3.84</div>
         <ul>
-          <li>Awards: Dean's List (Fall 2025), Honor's Dean Award (2025–26), WSU Warrior Scholarship (2025–26)</li>
-          <li>Relevant Coursework: Calculus I–III, Design in Engineering with Arduino, Discrete Mathematics, Programming &amp; Computation with MATLAB, Object-Oriented Programming with C++</li>
-          <li>Certificates: AWS Essentials of Prompt Engineering · CITI RCR (NSF/NIH Researchers) · Deloitte Data Analytics Job Simulation · Microsoft Office Suites</li>
+          <li>Awards: Dean's List (Fall 2025), Honor's Dean Award (2025–26), <a class="inline-link" href="https://wayne.edu/scholarships" target="_blank" rel="noopener noreferrer">WSU Warrior Scholarship</a> (2025–26)</li>
+          <li>Relevant Coursework: Calculus III, Design in Engineering with Arduino, Discrete Mathematics, Introduction to Programming and Computation, Object-Oriented Programming with C++, Physics I</li>
+          <li>Certificates: <a class="inline-link" href="https://aws.amazon.com/training/" target="_blank" rel="noopener noreferrer">AWS Essentials of Prompt Engineering</a> · <a class="inline-link" href="https://about.citiprogram.org/" target="_blank" rel="noopener noreferrer">CITI RCR Certification (NSF &amp; NIH Researchers)</a> · <a class="inline-link" href="https://nrffoundation.org/riseup" target="_blank" rel="noopener noreferrer">Customer Service &amp; Sales (NRF Foundation)</a> · Deloitte Data Analytics Job Simulation</li>
         </ul>
       </div>
     </div>
   </section>
 
   <section id="experience">
-    <h2 class="section-title"> Professional Experience</h2>
+    <h2 class="section-title">Professional Experience</h2>
 
     <div class="entry">
-      <div class="when">Incoming Sep 2026</div>
+      <div class="when">Sep – Oct 2026</div>
       <div>
-        <h3>Incoming Team Consultant</h3>
-        <div class="org">Edge to Ease · Detroit, MI</div>
+        <h3>Team Consultant</h3>
+        <div class="org"><a class="inline-link" href="https://www.newlab.com/detroit" target="_blank" rel="noopener noreferrer">Edge to Ease</a> · Detroit, MI</div>
+        <ul>
+          <li>Partnered with a 4-member team to prepare a Lovable-built wellness web app for iPhone and Android release on the App Store and Google Play</li>
+          <li>Supported the mobile build process using Capacitor, Supabase, and GitHub, including verifying project connections, login, and data access</li>
+          <li>Tracked account access, project links, and open blockers across the team to keep the release checklist on schedule</li>
+        </ul>
       </div>
     </div>
 
@@ -188,11 +208,11 @@
       <div class="when">May – Jul 2026</div>
       <div>
         <h3>Research Intern</h3>
-        <div class="org">Oakland University · Rochester, MI</div>
+        <div class="org"><a class="inline-link" href="https://www.oakland.edu/" target="_blank" rel="noopener noreferrer">Oakland University</a> · Rochester, MI</div>
         <ul>
-          <li>Selected as 1 of 10 students for the NSF-funded ApREECE REU to develop a wearable knee sleeve for human motion capture</li>
-          <li>Developing a sensor fusion system using bend, proximity, and stretch sensors with Arduino to support rehabilitation applications</li>
-          <li>Presenting research at the Oakland University Poster Showcase and the Mid-SURE Symposium at Michigan State University</li>
+          <li>Selected as 1 of 10 students for the <a class="inline-link" href="https://www.oakland.edu/secs/apreece/" target="_blank" rel="noopener noreferrer">NSF-funded ApREECE REU</a> to develop a wearable knee sleeve for human motion capture</li>
+          <li>Developed a sensor fusion system using bend, proximity, and stretch sensors with Arduino to support rehabilitation applications</li>
+          <li>Presented research at Oakland University Poster Showcase and <a class="inline-link" href="https://urca.msu.edu/midsure" target="_blank" rel="noopener noreferrer">Mid-SURE Research Symposium at Michigan State University</a></li>
         </ul>
       </div>
     </div>
@@ -201,59 +221,77 @@
       <div class="when">Jan – Apr 2026</div>
       <div>
         <h3>Team Consultant</h3>
-        <div class="org">BeReworn · Detroit, MI</div>
+        <div class="org"><a class="inline-link" href="https://www.linkedin.com/company/bereworn/" target="_blank" rel="noopener noreferrer">BeReworn</a> · Detroit, MI</div>
         <ul>
-          <li>Worked on a 6-member team supporting a fashion-technology startup reimagining Detroit's fashion ecosystem</li>
-          <li>Contributed data-driven insights and strategic recommendations to grow user engagement</li>
-          <li>Used GitHub and database platforms to organize project data and support team analysis</li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="entry">
-      <div class="when">Mar – Aug 2025</div>
-      <div>
-        <h3>Sales Retail Associate</h3>
-        <div class="org">GAP · Twelve Oaks Mall, Novi, MI</div>
-        <ul>
-          <li>Delivered personalized customer service, increasing repeat sales and client satisfaction</li>
-          <li>Collaborated with a 5–10 member team to consistently meet weekly sales goals</li>
-          <li>Processed 50+ transactions per shift at 85% accuracy</li>
+          <li>Worked on a 6-member team through <a class="inline-link" href="https://getinvolved.wayne.edu/" target="_blank" rel="noopener noreferrer">Warrior Consulting Group</a> supporting BeReworn, a fashion-technology startup reimagining Detroit's fashion ecosystem</li>
+          <li>Contributed to data-driven insights and strategic recommendations aimed at increasing user engagement and long-term growth</li>
+          <li>Utilized tools such as GitHub, Supabase, and Node.js to organize project data and support collaborative team analysis</li>
         </ul>
       </div>
     </div>
   </section>
 
-   <section id="leadership">
+  <section id="leadership">
     <h2 class="section-title">Leadership &amp; Professional Development</h2>
+
+    <div class="entry">
+      <div class="when">Nov 2026 → Present</div>
+      <div>
+        <h3>Incoming Co-Secretary and FWE Coordinator</h3>
+        <div class="org"><a class="inline-link" href="https://swe.org/" target="_blank" rel="noopener noreferrer">Society of Women Engineers</a> — <a class="inline-link" href="https://getinvolved.wayne.edu/organization/society-of-women-engineers" target="_blank" rel="noopener noreferrer">Wayne State Chapter</a> · Detroit, MI</div>
+      </div>
+    </div>
+
     <div class="entry">
       <div class="when">Apr 2026 → Present</div>
       <div>
-        <h3>Co-Service Chair</h3>
-        <div class="org">Alpha Kappa Psi — Professional Business Fraternity · Detroit, MI</div>
+        <h3>Service Chair</h3>
+        <div class="org"><a class="inline-link" href="https://akpsi.org/" target="_blank" rel="noopener noreferrer">Alpha Kappa Psi</a> — <a class="inline-link" href="https://getinvolved.wayne.edu/organization/akpsi" target="_blank" rel="noopener noreferrer">Professional Business Fraternity</a> · Detroit, MI</div>
         <ul>
-          <li>Coordinate community service initiatives and collaborate with over 80+ members to plan volunteer events and service opportunities</li>
-          <li>Assist in organizing service projects by coordinating event planning, member communication, and volunteer participation</li>
-          <li>Develop collaborative strategies to enhance member engagement and foster partnerships with local community organizations</li>
+          <li>Lead community service initiatives and collaborate with over 80+ members to plan volunteer events and service opportunities</li>
+          <li>Support planning and execution of 5+ service projects, managing event logistics, member communication, and volunteer coordination</li>
+          <li>Collaborate with chapter leadership to increase member engagement and strengthen partnerships with local community organizations</li>
         </ul>
       </div>
     </div>
-  </section> 
 
-  
+    <div class="entry">
+      <div class="when">Jul 2024 – Dec 2025</div>
+      <div>
+        <h3>Instructor</h3>
+        <div class="org"><a class="inline-link" href="https://kilsfarmington.com/" target="_blank" rel="noopener noreferrer">Kil's Taekwondo</a> · Farmington Hills, MI</div>
+        <ul>
+          <li>Taught classes of 20–25 students, effectively guiding belt progressions and martial arts techniques in a structured, safe environment</li>
+          <li>Coached students to refine skills, build discipline, confidence, fitness, and teamwork, resulting in over 85% student retention</li>
+          <li>Advised students individually, preparing lesson plans and supporting over 90% of students in successfully achieving belt promotions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <h2 class="section-title">Projects</h2>
+
+    <div class="project-card">
+      <h3>AI Resume Screener &amp; Job Matcher</h3>
+      <div class="meta">NLP-based tool that evaluates resume-job fit and provides improvement feedback · Oct – Nov 2026</div>
+      <ul>
+        <li>Built an AI-powered resume matching tool using Google AI Studio, Python, and NLP concepts to evaluate job compatibility</li>
+        <li>Analyzed resumes and job descriptions to generate similarity scores, identify matching skills, and highlight missing qualifications</li>
+        <li>Designed an interactive web interface that provides personalized feedback and actionable suggestions to improve resume-job alignment</li>
+      </ul>
+      <div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Google AI Studio</span></div>
+    </div>
     
     <div class="project-card">
       <h3>Garage Parking Sensor</h3>
-      <div class="meta">Course Project · Wayne State University · Sept – Dec 2025</div>
+      <div class="meta">Arduino-based Proximity Alert System · <a class="inline-link" href="https://wayne.edu/" target="_blank" rel="noopener noreferrer">Wayne State University</a> · Oct – Dec 2025</div>
       <img src="garage-sensor-poster.png" alt="Garage Parking Sensor Poster" style="width:100%; border-radius:2px; margin-top:14px;">
       <ul>
         <li>Developed a hardware-software solution using C++ and Arduino providing drivers real-time distanced feedback via RGB LEDs</li>
         <li>Integrated a HC-SR04 sensor to measure proximity, utilizing soldering and circuit assembly to ensure reliable system performance</li>
         <li>Coordinated with a team to design a functional $70 prototype, successfully presenting results at a departmental design showcase</li>
       </ul>
-
       <div class="tags"><span class="tag">Arduino</span><span class="tag">C++</span><span class="tag">Soldering</span></div>
     </div>
   </section>
@@ -263,23 +301,23 @@
     <div class="skills-grid">
       <div>
         <h3>Programming</h3>
-        <ul><li>C++</li><li>Python</li><li>MATLAB</li><li>Git/GitHub</li></ul>
+        <ul><li>C++</li><li>Python</li><li>JavaScript</li><li>MATLAB</li><li>Node.js</li><li>React.js</li><li>Git/GitHub</li></ul>
       </div>
       <div>
-        <h3>Hardware</h3>
-        <ul><li>Arduino IDE &amp; microcontrollers</li><li>Soldering &amp; circuit assembly</li><li>SolidWorks</li></ul>
+        <h3>Hardware &amp; Lab</h3>
+        <ul><li>Arduino IDE &amp; microcontrollers</li><li>Soldering &amp; circuit assembly</li><li>LabVIEW</li><li>SolidWorks</li></ul>
       </div>
       <div>
-        <h3>Tools</h3>
-        <ul><li>Canva</li><li>Google Workspace</li><li>Supabase</li></ul>
+        <h3>Tools &amp; Platforms</h3>
+        <ul><li>Cursor</li><li>Power BI</li><li>Supabase</li><li>Microsoft Office Suites</li></ul>
       </div>
       <div>
         <h3>Interests</h3>
-        <ul><li>Baking</li><li>Martial Arts</li><li>Mehendi Art</li><li>Painting</li><li>Word Puzzles</li></ul>
+        <ul><li>Baking</li><li>Jewelry Making</li><li>LEGO</li><li>Martial Arts</li><li>Mehendi Art</li><li>Painting</li><li>Sewing</li><li>Tennis</li><li>Volunteer Work</li><li>Word Puzzles</li></ul>
       </div>
       <div>
         <h3>Languages</h3>
-        <ul><li>Conversational in Telugu</li><li>Basic Proficiency in French</li></ul>
+        <ul><li>Conversational in Telugu</li></ul>
       </div>
     </div>
   </section>
@@ -289,9 +327,9 @@
     <div class="contact-links">
       <a href="mailto:aashika.m.07@gmail.com">aashika.m.07@gmail.com</a>
       <a href="tel:2488028654">248.802.8654</a>
-      <a href="https://linkedin.com/in/aashika-mukarigari" target="_blank" rel="noopener">linkedin.com/in/aashika-mukarigari</a>
+      <a href="https://linkedin.com/in/aashika-mukarigari" target="_blank" rel="noopener noreferrer">linkedin.com/in/aashika-mukarigari</a>
     </div>
-    <p class="fine">Detroit, MI</p>
+    <p class="fine">Metro Detroit, MI</p>
   </footer>
 
 </div>
